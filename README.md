@@ -1,2 +1,0 @@
-# rsketering
-Ketering Beograd
